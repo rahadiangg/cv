@@ -1,0 +1,7 @@
+name: kumo-runner-smoke
+on: push
+jobs:
+  hello:
+    runs-on: kumo-2c-4g
+    steps:
+      - run: echo "hello from a Kumo spot runner"; uname -a
