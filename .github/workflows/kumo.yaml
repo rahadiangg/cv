@@ -2,6 +2,6 @@ name: kumo-runner-smoke
 on: push
 jobs:
   hello:
-    runs-on: kumo-2c-4g
+    runs-on: kumo-ubuntu-latest
     steps:
       - run: echo "hello from a Kumo spot runner"; uname -a
