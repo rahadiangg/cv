@@ -5,3 +5,9 @@ jobs:
     runs-on: kumo-ubuntu-latest
     steps:
       - run: echo "hello from a Kumo spot runner"; uname -a
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+      
+      - run: docker info
+      - run: docker run --rm hello-world
